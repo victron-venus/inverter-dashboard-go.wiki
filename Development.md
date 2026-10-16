@@ -1,6 +1,6 @@
 # Development
 
-Read the [developer guide](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/development.md), [contribution policy](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/CONTRIBUTING.md) and [verification checklist](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/README-CHECKLIST.md).
+Read the [developer guide](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/docs/development.md), [contribution policy](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/CONTRIBUTING.md) and [verification checklist](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/README-CHECKLIST.md).
 
 Use the Go toolchain in `go.mod`. Build the whole root package with `go build .`; `go run main.go` omits other package files. Node.js is not a runtime dependency. The historical npm wrappers are not the authoritative build or release interface.
 
@@ -16,4 +16,4 @@ UI code and translations live in [inverter-dashboard-vue](https://github.com/vic
 
 Keep localized READMEs aligned on setup, security, storage and known limitations. SVG diagrams must be self-contained and accessible. Files in `docs/wiki` are reviewed publication sources; changing them does not itself update GitHub's wiki.
 
-Follow the [release strategy](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/RELEASING.md) and [runbook](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/release-workflow.md). Source review, CI, official artifacts, registry import and deployment are distinct steps. Preserve failed evidence; do not reuse a tag or bypass checks.
+Follow the [release strategy](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/RELEASING.md) and [runbook](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/docs/release-workflow.md). Source review, CI, official artifacts, registry import and deployment are distinct steps. Preserve failed evidence; do not reuse a tag or bypass checks.

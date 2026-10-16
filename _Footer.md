@@ -1,1 +1,1 @@
-Documentation source: [d1e464aee430](https://github.com/victron-venus/inverter-dashboard-go/tree/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/wiki). Wiki publication does not indicate a software release or deployment.
+Documentation source: [87cb23de2e17](https://github.com/victron-venus/inverter-dashboard-go/tree/87cb23de2e1786dd36c248a7568038697cfc68de/docs/wiki). Wiki publication does not indicate a software release or deployment.

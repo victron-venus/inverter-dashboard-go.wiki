@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Use read-only checks first. Do not toggle equipment or acknowledge a real alarm just to establish connectivity. The [full troubleshooting guide](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/troubleshooting.md) covers these cases in detail.
+Use read-only checks first. Do not toggle equipment or acknowledge a real alarm just to establish connectivity. The [full troubleshooting guide](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/docs/troubleshooting.md) covers these cases in detail.
 
 ## Page unavailable
 
@@ -22,4 +22,4 @@ For push, check HTTPS/browser/OS permissions, category preferences, store health
 
 ## Reporting
 
-Provide package/source version, embedded Vue version, platform, transport, sanitized status/error category, reproduction and expected behavior. Remove credentials, push endpoints/keys, private hosts and personal device inventories. Send confidential security reports through [SECURITY.md](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/SECURITY.md).
+Provide package/source version, embedded Vue version, platform, transport, sanitized status/error category, reproduction and expected behavior. Remove credentials, push endpoints/keys, private hosts and personal device inventories. Send confidential security reports through [SECURITY.md](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/SECURITY.md).

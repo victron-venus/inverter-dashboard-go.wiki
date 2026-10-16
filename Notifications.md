@@ -4,7 +4,7 @@ Native alarms use the source's original occurrence time. A reconnect does not tu
 
 Resolution, acknowledgement, silence and local presentation are different operations. Acknowledgement or silence can send real commands; they are not read-only troubleshooting steps. An inactive but unacknowledged alarm may still appear.
 
-![Source time, silent priming, eligibility, private queue and delivery stages](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-go/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/assets/notification-lifecycle.svg)
+![Source time, silent priming, eligibility, private queue and delivery stages](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-go/87cb23de2e1786dd36c248a7568038697cfc68de/docs/assets/notification-lifecycle.svg)
 
 ## Browser system notifications
 
@@ -14,4 +14,4 @@ Startup and reconnect prime history silently. Native push events require known s
 
 Limits include 64 subscriptions, 1024 pending deliveries, 3072-byte payloads, two concurrent requests and three attempts at most. Event lifetime is at most five minutes. The latest 4096 event keys are retained for duplicate suppression. Test notifications are limited to one per endpoint per minute and ten per minute globally.
 
-API 202 means queued; provider 2xx means accepted by the provider; an OS banner is separate evidence. Preserve keys and subscriptions during updates. Do not clear the store to debug delivery. The [full Web Push guide](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/web-push.md) documents supported providers, endpoint validation, cancellation and safe log fields.
+API 202 means queued; provider 2xx means accepted by the provider; an OS banner is separate evidence. Preserve keys and subscriptions during updates. Do not clear the store to debug delivery. The [full Web Push guide](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/docs/web-push.md) documents supported providers, endpoint validation, cancellation and safe log fields.
