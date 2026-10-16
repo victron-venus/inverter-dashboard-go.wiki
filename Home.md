@@ -2,9 +2,9 @@
 
 This wiki describes the Go server with its embedded shared Vue interface. It receives native Cerbo MQTT or HTTPS inverter-gateway telemetry and optionally integrates explicitly configured Home Assistant entities. It is a control surface, not only a chart viewer.
 
-Start with the [installation and language guides](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/README.md). Node.js is not needed to run a released binary. Select an explicit release/platform, verify its published identity, and configure your own source and authentication before starting.
+Start with the [installation and language guides](https://github.com/victron-venus/inverter-dashboard-go/blob/c6db03ac87de5a01eb97ff719adbe3877e3c9dbb/README.md). Node.js is not needed to run a released binary. Select an explicit release/platform, verify its published identity, and configure your own source and authentication before starting.
 
-![Sources, server, browser and private storage](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-go/87cb23de2e1786dd36c248a7568038697cfc68de/docs/assets/architecture.svg)
+![Sources, server, browser and private storage](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-go/c6db03ac87de5a01eb97ff719adbe3877e3c9dbb/docs/assets/architecture.svg)
 
 ## Guides
 
@@ -13,8 +13,10 @@ Start with the [installation and language guides](https://github.com/victron-ven
 - [Troubleshooting](Troubleshooting): read-only diagnosis and useful sanitized reports.
 - [Development](Development): source ownership, tests, official frontend adoption and release policy.
 
+- [Process and results](Process-and-results): illustrated update stages, the polling regression and the Home mapping contract.
+
 ## Essential boundaries
 
 An unset `DASHBOARD_SECRET` disables application authentication. Retained or stale telemetry does not authorize a new control command. DRY is not a global lock: persistent setpoint override follows its own controller protocol. A queued notification is not proof of OS display. Settings and push identity need persistent private storage, not a read-only configuration mount or temporary container filesystem.
 
-The versioned [operator guide](https://github.com/victron-venus/inverter-dashboard-go/blob/87cb23de2e1786dd36c248a7568038697cfc68de/docs/operations.md) provides the full details. This wiki's Markdown source is maintained in `docs/wiki`; repository changes are published to the wiki separately by a maintainer.
+The versioned [operator guide](https://github.com/victron-venus/inverter-dashboard-go/blob/c6db03ac87de5a01eb97ff719adbe3877e3c9dbb/docs/operations.md) provides the full details. This wiki's Markdown source is maintained in `docs/wiki`; repository changes are published to the wiki separately by a maintainer.
