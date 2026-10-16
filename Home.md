@@ -1,10 +1,20 @@
-# Inverter Dashboard · Go
+# Inverter Dashboard Go
 
-Go dashboard serving an embedded Vue interface for Victron telemetry, controller capabilities and configured Home Assistant devices.
+This wiki describes the Go server with its embedded shared Vue interface. It receives native Cerbo MQTT or HTTPS inverter-gateway telemetry and optionally integrates explicitly configured Home Assistant entities. It is a control surface, not only a chart viewer.
 
-- [Repository and setup](https://github.com/victron-venus/inverter-dashboard-go#readme)
-- [Web Push](https://github.com/victron-venus/inverter-dashboard-go/blob/main/docs/web-push.md)
-- [Release strategy](https://github.com/victron-venus/inverter-dashboard-go/blob/main/RELEASING.md)
-- [Security reporting](https://github.com/victron-venus/inverter-dashboard-go/blob/main/SECURITY.md)
+Start with the [installation and language guides](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/README.md). Node.js is not needed to run a released binary. Select an explicit release/platform, verify its published identity, and configure your own source and authentication before starting.
 
-Preserve private configuration, settings and Web Push identity across updates. The source of the embedded UI is recorded separately from the backend version.
+![Sources, server, browser and private storage](https://raw.githubusercontent.com/victron-venus/inverter-dashboard-go/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/assets/architecture.svg)
+
+## Guides
+
+- [Configuration](Configuration): file location, precedence, source selection and Home inventory.
+- [Notifications](Notifications): original event time, startup priming, private Web Push and delivery limits.
+- [Troubleshooting](Troubleshooting): read-only diagnosis and useful sanitized reports.
+- [Development](Development): source ownership, tests, official frontend adoption and release policy.
+
+## Essential boundaries
+
+An unset `DASHBOARD_SECRET` disables application authentication. Retained or stale telemetry does not authorize a new control command. DRY is not a global lock: persistent setpoint override follows its own controller protocol. A queued notification is not proof of OS display. Settings and push identity need persistent private storage, not a read-only configuration mount or temporary container filesystem.
+
+The versioned [operator guide](https://github.com/victron-venus/inverter-dashboard-go/blob/d1e464aee430b5a69cc5f98e1d1acf0d5cd441ee/docs/operations.md) provides the full details. This wiki's Markdown source is maintained in `docs/wiki`; repository changes are published to the wiki separately by a maintainer.
